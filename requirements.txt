@@ -1,0 +1,7 @@
+matplotlib
+numpy
+pyproj
+rasterio
+requests
+scipy
+shapely
